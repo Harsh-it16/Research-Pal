@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Pal</title>
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="hero">
+            <h1>🔬 Research Pal</h1>
+            <p>AI Research Assistant</p>
+        </div>
+
+        <!-- <div class="card progress-card">
+            <div class="section-header">
+                <span>Research Progress</span>
+                <span id="progressValue">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div> -->
+
+        <div class="card mode-card">
+            <div class="section-header">
+                <span>Current Mode</span>
+            </div>
+
+            <div class="mode-status">
+                <span class="status-dot"></span>
+                <span id="modeDisplay">Start Fresh</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="summarizeBtn" class="primary-btn">
+                ✨ Summarize
+            </button>
+
+            <button id="toggleBtn" class="secondary-btn">
+                🔄 Toggle Mode
+            </button>
+
+            <button id="saveNotesBtn" class="success-btn">
+                💾 Save Notes
+            </button>
+
+            <button id="resetBtn" class="danger-btn">
+                🗑 Reset
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="section-header">
+                <span>Research Notes</span>
+                <span id="charCount">0 chars</span>
+            </div>
+
+            <textarea
+                id="notes"
+                placeholder="Capture insights, references, ideas, and research notes..."
+            ></textarea>
+        </div>
+
+        <div class="card">
+            <div class="section-header">
+                <span>Generated Insights</span>
+
+                <button id="copyBtn" class="mini-btn">
+                    📋 Copy
+                </button>
+            </div>
+
+            <div id="results">
+                <div class="empty-state">
+                    💡 No summaries generated yet.<br>
+                    Click <b>Summarize</b> to begin.
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="sidepanel.js"></script>
+</body>
+</html>
